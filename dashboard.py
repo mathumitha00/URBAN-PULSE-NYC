@@ -19,7 +19,7 @@ st.divider()
 # Load cleaned dataset
 @st.cache_data
 def load_data():
-    data = pd.read_csv("data/processed/nyc_311_cleaned.csv")
+    data = pd.read_csv("data/processed/nyc_311_public.csv")
 
     data["created_date"] = pd.to_datetime(
         data["created_date"], errors="coerce"

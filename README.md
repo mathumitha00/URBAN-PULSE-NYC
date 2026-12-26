@@ -310,3 +310,39 @@ Overall, this project demonstrates how raw data
 can be transformed into meaningful insights
 through data cleaning, SQL analysis, visualization,
 and interactive dashboard development.
+
+
+## How to Run the Project
+
+### 1. Download the Repository
+Download the project from GitHub and extract the ZIP file.
+
+### 2. Install Required Libraries
+Open a terminal in the project folder and run:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 3. Dataset
+The project analyzes 100,000 NYC 311 service requests.
+
+A sample dataset containing 1,000 records is available at:
+
+`data/processed/nyc_311_sample.csv`
+
+The full cleaned dataset is not included in the repository due to its size.
+
+### 4. Run the Streamlit Dashboard
+
+```bash
+python -m streamlit run dashboard.py
+```
+
+The dashboard will open in your browser.
+
+### 5. Explore the Dashboard
+- View key performance indicators.
+- Filter complaints by borough, status, and agency.
+- Explore complaint trends and visualizations.
+- Download filtered data as CSV.

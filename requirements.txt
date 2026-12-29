@@ -1,7 +1,0 @@
-pandas
-numpy
-requests
-mysql-connector-python
-matplotlib
-seaborn
-streamlit
